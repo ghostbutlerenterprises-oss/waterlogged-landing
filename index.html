@@ -94,6 +94,11 @@
   .band-ink{background:var(--navy);color:#f6efe0}
   .band-ink p{color:#d7ccb3}
   .band-ink .kicker{color:#e4b3ad}
+  .report-show{align-items:center}
+  .report-art{position:relative;width:320px;height:420px;flex:none}
+  .report-art .phone{width:168px;height:364px;border-radius:24px;box-shadow:6px 10px 0 rgba(20,17,14,.16)}
+  .report-art .phone-front{right:0;top:0}
+  .report-art .phone-back{right:118px;top:48px}
 
   .btn{display:inline-block;background:var(--red);color:#f6efe0;font-family:"IBM Plex Mono",monospace;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;padding:13px 18px;border:1.5px solid var(--ink);white-space:nowrap}
   .btn:hover{background:var(--red-deep)}
@@ -133,6 +138,9 @@
     .phone-back{right:auto;left:50%;top:58px;transform:translateX(-88%) rotate(-5.5deg)}
     .features{grid-template-columns:1fr;padding:36px 0}
     .band-inner{flex-direction:column;align-items:flex-start}
+    .report-art{width:100%;height:390px}
+    .report-art .phone-front{right:auto;left:50%;transform:translateX(-6%)}
+    .report-art .phone-back{right:auto;left:50%;transform:translateX(-86%) rotate(-5.5deg)}
     .trust-row{grid-template-columns:repeat(2,1fr)}
     .nav-links a:not(.nav-cta){display:none}
     .email{flex-direction:column}
@@ -201,7 +209,7 @@
 <section class="wrap features">
   <div class="feat">
     <h3>Today’s bite, decided</h3>
-    <p>A fresh daily read on where and when to go — best window, target species, and a plan B — free, every morning. The Dock is the home screen: guide’s report, then you fish.</p>
+    <p>A fresh daily read on where and when to go — the fishing report, today’s windows, solunar, and the next few days — free, every morning.</p>
   </div>
   <div class="feat">
     <h3>The live chart</h3>
@@ -214,13 +222,17 @@
 </section>
 
 <section class="band">
-  <div class="wrap band-inner">
+  <div class="wrap band-inner report-show">
     <div>
       <div class="kicker">Free daily report</div>
       <h2>See where they’re biting today</h2>
       <p>Pick your market — Tampa Bay, Sarasota, Charlotte Harbor, Naples, Biscayne, or Florida Bay — for today’s read on window, target, tide, and wind. Posted fresh every day. No app required.</p>
+      <a class="btn" href="https://report.inshorebite.app" style="margin-top:18px">Read today’s report →</a>
     </div>
-    <a class="btn" href="https://report.inshorebite.app">Read today’s report →</a>
+    <div class="report-art" aria-hidden="true">
+      <div class="phone phone-back"><img src="brand/shot-windows.png" alt="" /></div>
+      <div class="phone phone-front"><img src="brand/shot-report.png" alt="Inshore Bite fishing report — August 21, topwater window" /></div>
+    </div>
   </div>
 </section>
 
